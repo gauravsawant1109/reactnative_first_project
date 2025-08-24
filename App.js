@@ -25,6 +25,11 @@ export default function App() {
           component={AboutScreen} 
           options={{ title: "About" }}
         />
+        <Stack.Screen 
+          name="new change" 
+          component={AboutScreen} 
+          options={{ title: "new change" }}
+        />
       </Stack.Navigator>
     </NavigationContainer>
   );
